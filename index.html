@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:title" content="Gianella - Mis XV Años" />
+    <meta property="og:description"
+        content="¡La cuenta regresiva ha comenzado! Descubre los detalles y confirma tu asistencia." />
+
+    <meta property="og:image" content="https://lunofest.github.io/15Gianella230127/assets/imagenes/miniatura.png" />
+    <meta property="og:url" content="https://lunofest.github.io/15Gianella230127/" />
+    <meta property="og:type" content="website" />
+
+    <meta property="og:image:type" content="image/png" />
+
+    <meta http-equiv="Cache-Control" content="no-store">
+    <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="s-maxage=3600">
+    <meta http-equiv="Cache-Control" content="max-age=3600">
+
+    <script src="cache.js"></script>
+    <script src="main.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;500;600;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="css/normalize.css?v10">
+    <link rel="stylesheet" href="css/styles.css?v10">
+    <link rel="stylesheet" href="css/guest.css?v10">
+    <title>Gianella - Mis 15 años</title>
+</head>
+
+<body>
+
+    <section class="intro" id="intro">
+        <div class="intro__container">
+            <h1 class="intro__titulo">MIS <span class="intro__xv">XV</span> GIANELLA</h1>
+            <p class="intro__subtitulo">QUIERO QUE SEAS PARTE DE ESTE MOMENTO TAN IMPORTANTE PARA MI</p>
+            <button class="intro__btn" onclick="ingresar()">INGRESAR</button>
+        </div>
+    </section>
+
+    <header class="header">
+
+        <div class="header__container">
+
+            <div class="header__name">MIS <span class="xv">XV</span> <br> GIANELLA</div>
+            <div class="temporizador">
+                <p class="temporizador__title">Falta muy poco</p>
+                <div class="temporizador__items">
+                    <div class="temporizador__item">
+                        <span id="dias">00</span>
+                        <span class="temporizador__label">Días</span>
+                    </div>
+                    <div class="temporizador__item">
+                        <span id="horas">00</span>
+                        <span class="temporizador__label">Horas</span>
+                    </div>
+                    <div class="temporizador__item">
+                        <span id="minutos">00</span>
+                        <span class="temporizador__label">Min</span>
+                    </div>
+                    <div class="temporizador__item">
+                        <span id="segundos">00</span>
+                        <span class="temporizador__label">Seg</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header__arrow"></div>
+
+    </header>
+
+
+    <main>
+
+        <section class="frasePrincipal">
+            <p class="frasePrincipal__texto">
+                Hay momentos mágicos que se convierten en recuerdos para toda la vida, y este es uno de ellos.
+                Me encantaría que formes parte de una noche especial e inolvidable: ¡MIS 15!
+            </p>
+        </section>
+
+        <section class="cuando">
+            <img src="assets/iconos/cuando.svg" alt="" class="cuando__icono">
+            <h2 class="cuando__titulo">¿CUÁNDO?</h2>
+            <p class="cuando__fecha">23 de Enero de 2027</p>
+            <p class="cuando__hora">21:00 Hr</p>
+        </section>
+
+        <section class="donde">
+            <img src="assets/iconos/donde.svg" alt="" class="donde__icono">
+            <h2 class="donde__titulo">¿DONDE?</h2>
+            <article class="donde__misa" style="display: none;">
+                <h2 class="donde__titulo">MISA</h2>
+                <p class="donde__direccion">
+                    Nombre de la iglesia/capilla: No incluido<br>
+                    Fecha: No incluido<br>
+                    Hora: No incluido<br>
+                    Dirección: No incluido<br>
+                    Ubicación: No incluido
+                </p>
+            </article>
+            <article class="donde__fiesta">
+                <h2 class="donde__titulo">FIESTA</h2>
+                <p class="donde__direccion">SALÓN "GAIA" <br> 23 de Enero de 2027 <br> 21:00 Hr <br> Pergamino, <br>
+                    Provincia de Buenos Aires.
+                </p>
+                <a href="https://maps.app.goo.gl/BLnqpc1zmRYDteYLA" target="_blank" class="donde__btn">Ver ubicacion</a>
+            </article>
+        </section>
+
+        <section class="galeria" id="fotos">
+            <h3 class="title--fotos">Mis Fotos</h3>
+            <h5 class="parrafo--fotos">Desliza <br> (ó toca para ampliar)</h5>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/uno.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/uno.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/dos.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/dos.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/tres.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/tres.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/cuatro.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/cuatro.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/cinco.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/cinco.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/seis.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/seis.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/siete.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/siete.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/ocho.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/ocho.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/nueve.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/nueve.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="assets/imagenes/fotos/diez.webp" class="fancybox" data-fancybox="gallery">
+                            <img class="swiper__img" src="assets/imagenes/fotos/diez.webp" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="donde">
+            <img src="assets/iconos/itinerario.webp" alt="" class="itinerario__icono">
+            <h2 class="donde__titulo">ITINERARIO</h2>
+            <p class="donde__direccion">
+                23 de Enero de 2027<br>
+                Ingreso de invitados: 21:00<br>
+                Tu ingreso: 21:40<br>
+                Cena: 22:30<br>
+                Inicio del baile: 23:30<br>
+                Fin de la fiesta: 06:00
+            </p>
+        </section>
+
+        <section class="regalos">
+            <img src="assets/iconos/regalos.svg" alt="" class="regalos__icono">
+            <h2 class="regalos__titulo">REGALOS</h2>
+            <p class="regalos__texto">
+                Quiero que sepas que tu presencia es lo más importante en mi fiesta y si deseas hacerme un
+                presente, podrás colocar tu sobrecito en la urna en la entrada del salón, o también podés
+                hacerlo por transferencia a mi cuenta...
+                y recuerda: <br> ¡Tu cariño es el mejor regalo que puedo recibir!
+            </p>
+            <button class="regalos__btn" onclick="toggleCuenta()">Ver cuenta</button>
+            <div class="regalos__cuenta" id="cuenta">
+                <p class="regalos__alias">ALIAS: Gianecjs</p>
+                <button class="regalos__copiar" onclick="copiarAlias(this)">Copiar</button>
+            </div>
+            <article class="regalos__cbu" style="display: none;">
+                <p class="regalos__alias">CBU: No incluido</p>
+            </article>
+        </section>
+
+        <section class="nombre">
+            <h2 class="nombre__texto">MIX <span class="nombre__xv">XV</span> <br> GIANELLA</h2>
+        </section>
+        <!-- 
+        <img class="foto" src="assets/foto1.webp" alt=""> -->
+
+        <section class="texto">
+            <p class="texto__frase">TE INVITO A FESTEJAR <br> ESTA NOCHE <span
+                    class="texto__destacado">INOLVIDABLE</span></p>
+        </section>
+
+        <section class="dresscode">
+            <img src="assets/iconos/dresscode.svg" alt="" class="dresscode__icono">
+            <h2 class="dresscode__titulo">DRESSCODE</h2>
+            <p class="dresscode__texto">ELEGANTE SPORT<br>Colores reservados: blanco, azul, gris, plateado</p>
+        </section>
+
+        <section class="album">
+            <img src="assets/iconos/album.svg" alt="" class="album__icono">
+            <h2 class="album__titulo">ETIQUÉTAME</h2>
+            <p class="album__texto">Podés compartir tus fotos y videos <br> de la fiesta en instagram y etiquétame</p>
+            <a href="https://www.instagram.com/giane_8644/?utm_source=ig_web_button_share_sheet" target="_blank"
+                class="album__btn">@Giane_8644</a>
+            <article class="album__compartido" style="display: none;">
+                <h2 class="album__titulo">ÁLBUM COMPARTIDO</h2>
+                <p class="album__texto">Link del álbum compartido: No incluido</p>
+            </article>
+        </section>
+
+        <section class="dresscode">
+            <img src="assets/iconos/itinerario.webp" alt="" class="playlist__icono">
+            <h2 class="dresscode__titulo">PLAYLIST</h2>
+            <p class="dresscode__texto">¿Qué canción no puede faltar en mi fiesta? <br> Enviámela por WhatsApp y la sumo
+                a la lista.</p>
+            <form class="confirmacion__form" id="formPlaylist" onsubmit="enviarCancion(event)">
+                <label class="confirmacion__label playlist__label">Canción y artista</label>
+                <input type="text" class="confirmacion__input" id="cancion" placeholder="Canción y artista" required>
+
+                <button type="submit" class="confirmacion__btn">ENVIAR CANCIÓN</button>
+            </form>
+        </section>
+
+        <section class="guest" id="guest">
+            <button type="button" class="guest__admin" id="guest_admin_open" aria-label="Ver lista de invitados"
+                aria-haspopup="dialog" title="Ver lista de invitados">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M3.2 19.5v-1.4A4.1 4.1 0 0 1 7.3 14h3.4a4.1 4.1 0 0 1 4.1 4.1v1.4" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <path d="M15.6 14.3a3.4 3.4 0 0 1 5.2 2.9v2.3" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" />
+                    <circle cx="17" cy="8.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+            </button>
+
+            <header class="guest__header">
+                <div class="guest__title_row">
+                    <span class="guest__icon_wrap" aria-hidden="true">
+                        <svg class="guest__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                            <rect x="16" y="3.5" width="9" height="6" rx="2.5" fill="currentColor" opacity="0.8" />
+                            <rect x="6" y="7" width="28" height="36" rx="5" fill="none" stroke="currentColor"
+                                stroke-width="2.2" />
+                            <circle cx="13.5" cy="15" r="2.1" fill="currentColor" />
+                            <path d="M10.4 21.4c0-1.8 1.4-3.1 3.1-3.1s3.1 1.3 3.1 3.1Z" fill="currentColor" />
+                            <path class="guest__icon_row" d="M20 15.5h8" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" />
+                            <circle cx="13.5" cy="29" r="2.1" fill="currentColor" />
+                            <path d="M10.4 35.4c0-1.8 1.4-3.1 3.1-3.1s3.1 1.3 3.1 3.1Z" fill="currentColor" />
+                            <path class="guest__icon_row guest__icon_row_delay" d="M20 29.5h8" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <circle cx="37" cy="36" r="7.5" fill="var(--west_color_accent)"
+                                stroke="var(--west_color_bg)" stroke-width="2" />
+                            <path class="guest__icon_check" d="M33.6 36.1l2.4 2.4 4.6-5" fill="none" stroke="#ffffff"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                    <h2 class="guest__title">Confirmación de asistencia</h2>
+                </div>
+                <p class="guest__description">Recuerda que tienes hasta el 25 de diciembre para confirmar tu asistencia.
+                </p>
+            </header>
+
+            <form class="guest__form" id="guest_form" novalidate>
+                <div class="guest__field">
+                    <label class="guest__label guest__label_center" for="guest_personas">¿Para cuántas personas
+                        confirmas
+                        esta
+                        invitación?</label>
+                    <div class="guest__select_wrapper">
+                        <select class="guest__select" id="guest_personas" name="guest_personas" required>
+                            <option value="" data-guest-placeholder>Cantidad de invitados</option>
+                        </select>
+                        <svg class="guest__select_chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="guest__guest_list" id="guest_guest_list" aria-live="polite"></div>
+
+                <div class="guest__actions">
+                    <button type="submit" class="guest__submit" id="guest_submit">Confirmar asistencia</button>
+                </div>
+
+                <div class="guest__errors" id="guest_errors" role="alert" aria-live="assertive"></div>
+            </form>
+
+            <div class="guest__success" id="guest_success" role="status" aria-live="polite" hidden>
+                <div class="guest__success_icon_wrap">
+                    <svg class="guest__success_icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+                        <path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h3 class="guest__success_title">¡Has confirmado exitosamente!</h3>
+                <p class="guest__success_text">Gracias por responder a la invitación. Hemos registrado tu confirmación.
+                </p>
+            </div>
+
+            <div class="guest__gate" id="guest_gate" aria-hidden="true" hidden>
+                <div class="guest__gate_overlay" data-gate-close></div>
+                <div class="guest__gate_dialog" role="dialog" aria-modal="true" aria-labelledby="guest_gate_title"
+                    aria-describedby="guest_gate_desc">
+                    <button type="button" class="guest__gate_close" data-gate-close aria-label="Cerrar">&times;</button>
+
+                    <div class="guest__gate_icon_wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <rect x="4.5" y="10" width="15" height="10.5" rx="2.5" fill="none" stroke="currentColor"
+                                stroke-width="1.8" />
+                            <path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" />
+                            <circle cx="12" cy="15" r="1.6" fill="currentColor" />
+                        </svg>
+                    </div>
+
+                    <h3 class="guest__gate_title" id="guest_gate_title">Acceso a la lista</h3>
+                    <p class="guest__gate_desc" id="guest_gate_desc">Ingresa la contraseña para ver la lista de
+                        invitados.</p>
+
+                    <form class="guest__gate_form" id="guest_gate_form" novalidate>
+                        <div class="guest__gate_field">
+                            <label class="guest__gate_label" for="guest_gate_input">Contraseña</label>
+                            <div class="guest__gate_input_wrap">
+                                <input class="guest__gate_input" id="guest_gate_input" name="guest_gate_input"
+                                    type="password" autocomplete="current-password" placeholder="Escribe la contraseña">
+                                <button type="button" class="guest__gate_toggle" id="guest_gate_toggle"
+                                    aria-label="Mostrar contraseña" aria-pressed="false" tabindex="-1">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                        <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"
+                                            fill="none" stroke="currentColor" stroke-width="1.7" />
+                                        <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor"
+                                            stroke-width="1.7" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <span class="guest__gate_error" id="guest_gate_error" role="alert"></span>
+                        </div>
+
+                        <div class="guest__gate_actions">
+                            <button type="button" class="guest__gate_cancel" data-gate-close>Cancelar</button>
+                            <button type="submit" class="guest__gate_accept">Aceptar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="guest__loading" id="guest_loading" role="status" aria-live="polite" aria-busy="false" hidden>
+                <div class="guest__loading_overlay"></div>
+                <div class="guest__loading_card">
+                    <span class="guest__loading_spinner" aria-hidden="true"></span>
+                    <h3 class="guest__loading_title">Guardando tu respuesta…</h3>
+                    <p class="guest__loading_text">Estamos registrando tu confirmación. No cierres esta ventana.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="donde" style="display: none;">
+            <h2 class="donde__titulo">PADRES Y PADRINOS</h2>
+            <p class="donde__direccion">No incluido</p>
+        </section>
+
+        <section class="fraseFinal">
+            <h2 class="fraseFinal__texto">Tu presencia será el regalo más lindo que pueda recibir. <br> ¡Te espero para
+                compartir una noche juntos llena de alegría, emoción y momentos inolvidables!</h2>
+        </section>
+
+    </main>
+
+
+    <footer class="footer__final1">
+        <div class="footer__inner1">
+            <div class="footer__brand1">
+                <p class="footer__text1">
+                    Página creada por <strong>Luno Digitales</strong>
+                    para los 15 años de <strong>Gianella</strong>.<br>
+                    Todos los derechos reservados. <br>Visítanos en:
+                </p>
+
+            </div>
+
+
+            <a class="footer__site1" href="https://www.luno.net.ar" target="_blank" rel="noopener">www.luno.net.ar</a>
+            <div class="footer__social3">
+                <p class="footer__follow1">Síguenos en nuestras redes</p>
+                <a class="icon-link1"
+                    href="https://www.instagram.com/lunodigitales?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    aria-label="Instagram de Luno Digitales">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"
+                            fill="none" />
+                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" fill="none" />
+                        <circle cx="18.2" cy="5.8" r="0.7" fill="currentColor" />
+                    </svg>
+                </a>
+                <a class="icon-link1" href="https://www.facebook.com/profile.php?id=61581720891655" target="_blank"
+                    rel="noopener" aria-label="Facebook de Luno Digitales">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <style>
+        /* ///////////////// footer /////////////////////// */
+
+
+        .footer__final1 {
+            background: linear-gradient(180deg, #070172 0%, #282828 100%);
+            color: #ffffff;
+            padding: 1.5em 0;
+
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            font-size: 14px;
+            width: clamp(100px, 100%, 1800px);
+            text-align: center;
+            margin: 0 auto 0;
+        }
+
+        .footer__inner1 {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: center;
+            text-align: center;
+            padding: 0 1em;
+        }
+
+        .footer__text1 {
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        .footer__text1 strong {
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .footer__site1 {
+            display: inline-block;
+            margin-top: 8px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .footer__site1:hover {
+            text-decoration: underline;
+        }
+
+        .footer__social3 {
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 5px;
+        }
+
+        .footer__follow1 {
+            margin: 0;
+            font-size: 14px;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer__final1 .icon-link1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .footer__final1 .icon-link1 svg {
+            width: 28px !important;
+            height: 28px !important;
+            display: block;
+            margin: 0;
+        }
+
+        .footer__final1 .icon-link1:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+
+
+
+
+
+
+
+
+
+    <button class="floating-btn" id="floatingBtn" onclick="toggleMusica()">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <rect x="6" y="4" width="4" height="16" rx="1" />
+            <rect x="14" y="4" width="4" height="16" rx="1" />
+        </svg>
+    </button>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+    <script src="js/guest.js?v10"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
